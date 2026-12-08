@@ -12,23 +12,23 @@ class Meerkly < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.1/meerkly-1.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "89264093f66a4bcb51977d2d990c15d76914d1017b3e40c6af8aedebae4a33a0"
+      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.2/meerkly-1.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "c1568bbaf584526d1b556814d2391be774e53dc0902ddc30f4a20a762d4a4100"
     end
     on_intel do
-      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.1/meerkly-1.3.1-x86_64-apple-darwin.tar.gz"
-      sha256 "44f650e0b60d3881efcffea23c6aaffe3c7a69f6671b824f8afbccbeba740dc2"
+      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.2/meerkly-1.3.2-x86_64-apple-darwin.tar.gz"
+      sha256 "37eb4acb89abdc33c3a1eb5f42e03add89d19c6c8af7ff1332ed9947c2c72a36"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.1/meerkly-1.3.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3622629270de1740914da0b15bd3911ff3b148e8901b6cd4210be648404f7fd1"
+      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.2/meerkly-1.3.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "746d2b26086b249a84577db16144ba5d91fd1c46bec4ab92b93c82fe9888516e"
     end
     on_intel do
-      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.1/meerkly-1.3.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "203832d2a2d9cce284978256889fa13794eaf416ba04a6050faa462b3fc1554b"
+      url "https://github.com/meerkly/meerkly-agent/releases/download/v1.3.2/meerkly-1.3.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5bbb4da6262c97619710e58ae5d69ce4c5947b91e7b1ec5b909394dfa2c9b155"
     end
   end
 
